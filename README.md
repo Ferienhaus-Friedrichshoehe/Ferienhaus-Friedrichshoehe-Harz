@@ -1,0 +1,1 @@
+# Ferienhaus-Friedrichshoehe-Harz
